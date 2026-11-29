@@ -28,7 +28,7 @@ src/
     ├── Progress.luau
 ```
 
-Los módulos se han separado según la estructura de Roblox que compartí. El proyecto también utiliza dependencias propias o externas ([PlayerState](https://playerstate.netlify.app/) y [rbx-cryptography](https://github.com/daily3014/rbx-cryptography)) que no están incluidas aquí; por eso este repositorio no es un proyecto independiente listo para ejecutar.
+Los módulos se han separado según la estructura de Roblox que compartí. El proyecto también utiliza dependencias propias o externas ([PlayerState](https://playerstate.netlify.app/) y [rbx-cryptography](https://github.com/daily3014/rbx-cryptography)) que no están incluidas aquí; el archivo .rbx no esta disponible por el momento, por eso este repositorio no es un proyecto independiente listo para ejecutar.
 
 ## Evidencia y estado
 
@@ -44,5 +44,5 @@ El código fuente de cada módulo está disponible en `src/`. La place se utiliz
 
 ## Contacto
 
-- **Discord:** pendiente de añadir
+- **Discord:** [Mi_Tio](https://discord.com/users/449368724504576000)
 - **GitHub:** JekaVSX
