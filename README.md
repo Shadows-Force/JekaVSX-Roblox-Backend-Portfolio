@@ -10,6 +10,7 @@ Desarrollo sistemas backend para Roblox con **Luau**. Actualmente trabajo en una
 | **Economy** | Operaciones `set`, `increment` y `decrement` sobre monedas del jugador. | [`Economy.luau`](src/ServerStorage/Systems/Economy.luau) |
 | **Inventory** | Añadir o Quitar Items, Incrementar o Decrementar Items no "Mutables" o "Acumulables" | [`Inventory.luau`](src/ServerStorage/Systems/Inventory.luau) |
 | **Shop** | Código inicial para consultar precios, cobrar y añadir objetos al inventario. | [`Shop/Item.luau`](src/ServerStorage/Systems/Shop/Item.luau) |
+| **Progress** | Sistema de Progresion Modular | [`Progress`](src/ServerStorage/Systems/Progress/) |
 
 ## Cómo está organizado
 
@@ -23,7 +24,8 @@ src/
 └── ServerStorage/Systems/
     ├── Economy.luau
     ├── Inventory.luau
-    └── Shop/Item.luau
+    ├── Shop/Item.luau
+    ├── Progress.luau
 ```
 
 Los módulos se han separado según la estructura de Roblox que compartí. El proyecto también utiliza dependencias propias o externas ([PlayerState](https://playerstate.netlify.app/) y [rbx-cryptography](https://github.com/daily3014/rbx-cryptography)) que no están incluidas aquí; por eso este repositorio no es un proyecto independiente listo para ejecutar.
@@ -36,7 +38,7 @@ El código fuente de cada módulo está disponible en `src/`. La place se utiliz
 
 ## Próximos sistemas
 
-- [ ] Sistema de Progresion: pendiente
+- [x] Sistema de Progresion: Mejorando
 - [ ] Sistema de Matchmaking: pendiente
 - [ ] Sistema de Server Infrastructure: pendiente
 
