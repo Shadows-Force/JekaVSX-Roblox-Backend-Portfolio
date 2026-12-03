@@ -4,7 +4,7 @@
 
 ![Codigo Economy](../evidence/Codigo_Economy.png)
 
-<video src="../evidence/Video_Economy" controls width="100%"></video>
+<video src="../evidence/Video_Economy.mp4" controls width="100%"></video>
 
 ---
 
